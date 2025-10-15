@@ -1,0 +1,86 @@
+#end {
+    background-color: #f2f5f7;
+    list-style: none;
+    padding: 5rem 3.125rem; /* 80px 50px */
+  }
+  
+  .baka {
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .baka div ul li {
+    list-style-type: none;
+    padding: 0.3125rem; /* 5px */
+  }
+  
+  .beever {
+    display: flex;
+    justify-content: space-between;
+    margin: 2.5rem 0rem; /* 40px 0px */
+  }
+  
+  .beever h6 {
+    padding-top: 0.625rem; /* 10px */
+  }
+  
+  .bum {
+    background-color: #c3f53c;
+    width: 4.6875rem; /* 75px */
+    height: 1.25rem; /* 20px */
+    border-radius: 3.125rem; /* 50px */
+    background-position: center;
+    border: #002c15;
+    font-family: "Inter", sans-serif;
+    font-size: x-small;
+    color: #002c15;
+    padding-bottom: 0.125rem; /* 2px */
+    font-weight: 600;
+  }
+  
+  .bold {
+    font-weight: 600;
+  }
+  
+  .custom-dropdown-btn {
+    font-family: "Inter", sans-serif;
+    background-color: white;
+    width: 10.625rem; /* 170px */
+    height: 3.125rem; /* 50px */
+    border-radius: 3.125rem; /* 50px */
+    background-position: center;
+    color: black;
+    border: 0.0625rem solid #002c15; /* 1px */
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    margin: 0;
+  }
+  
+  .dropdown {
+    font-family: "Inter", sans-serif;
+    background-color: white;
+    width: 10.625rem; /* 170px */
+    height: 3.125rem; /* 50px */
+    border-radius: 3.125rem; /* 50px */
+    background-position: center;
+    color: black;
+    border: 0.0625rem solid #002c15; /* 1px */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    margin: 0;
+  }
+  
+  /* Fix active and open states */
+  .custom-dropdown-btn.show,
+  .custom-dropdown-btn:focus,
+  .custom-dropdown-btn:active {
+    background-color: white !important;
+    color: black !important;
+    border-radius: 3.125rem !important; /* 50px */
+    border: 0.0625rem solid #002c15 !important; /* 1px */
+    box-shadow: none !important;
+  }
+  

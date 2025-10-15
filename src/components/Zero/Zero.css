@@ -1,0 +1,80 @@
+.grind {
+    font-family: "Inter", sans-serif;
+    background-color: #c3f53c;
+    width: 10rem; /* 160px */
+    height: 3.125rem; /* 50px */
+    border-radius: 3.125rem; /* 50px */
+    background-position: center;
+    color: black;
+    border: #002c15;
+    margin-top: 1.875rem; /* 30px */
+    margin-bottom: 3.75rem; /* 60px */
+    display: flex;
+    padding: 0.9375rem; /* 15px */
+    font-weight: 600;
+  }
+  
+  .grind img {
+    padding-left: 0.1875rem; /* 3px */
+  }
+  
+  .boy {
+    font-weight: 600;
+    font-size: 4.375rem; /* 70px */
+    font-family: "Inter", sans-serif;
+    margin: 0;
+    color: white;
+    padding-bottom: 0.9375rem; /* 15px */
+  }
+  
+  .boy span {
+    color: #c3f53c;
+  }
+  
+  #nah {
+    display: flex;
+    justify-content: space-between;
+    margin: -0.5rem; /* -8px */
+    padding: 5rem; /* 80px */
+  }
+  
+  .bing {
+    color: white;
+    padding-left: 3.75rem; /* 60px */
+    padding-top: 4.375rem; /* 70px */
+  }
+  
+  .bing h4 {
+    padding-bottom: 1.25rem; /* 20px */
+  }
+  
+  .tea {
+    height: 25rem; /* 400px */
+    width: auto;
+    padding-top: 2.5rem; /* 40px */
+  }
+  
+  .rizz {
+    background-color: #002c15;
+    display: flex;
+    max-height: 36rem; /* 576px */
+    height: 36rem; /* 576px */
+    max-width: 80rem; /* 1280px */
+    width: 80rem; /* 1280px */
+    border-radius: 3.125rem; /* 50px */
+  }
+  
+  .greed {
+    color: #c3f53c;
+    margin-right: 29.0625rem; /* 465px */
+    margin-bottom: 1.25rem; /* 20px */
+    border-bottom-width: 0.3125rem; /* 5px */
+    border-bottom-style: solid;
+    border-bottom-color: #c3f53c;
+  }
+  
+  .negro {
+    padding-bottom: 1.25rem; /* 20px */
+    margin: 0;
+  }
+  

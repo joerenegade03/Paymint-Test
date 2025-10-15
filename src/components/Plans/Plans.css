@@ -1,0 +1,74 @@
+* {
+    font-family: sans-serif;
+  }
+  
+  #think {
+    background-color: white;
+    text-align: center;
+    justify-content: center;
+    margin-top: -1.5625rem;        /* -25px */
+    padding-bottom: 3.75rem;       /* 60px */
+  }
+  
+  .gyat {
+    background-color: #c3f53c;
+    width: 8.75rem;                /* 140px */
+    height: 3.125rem;              /* 50px */
+    border-radius: 3.125rem;       /* 50px */
+    background-position: center;
+    color: black;
+    border: #002c15;
+    font-family: "Inter", sans-serif;
+  }
+  
+  .pool {
+    text-align: left;
+    justify-content: center;
+    display: flex;
+    justify-content: space-evenly;
+    margin: 3.125rem 6.25rem;      /* 50px 100px */
+  }
+  
+  .nigga {
+    padding: 1.875rem;             /* 30px */
+    border-radius: 3.125rem;       /* 50px */
+    transition: transform 0.5s, background 0.5s;
+  }
+  
+  .nigga:hover {
+    background-color: #002c15;
+    color: white;
+    transform: scale(1.05);
+  }
+  
+  .nigga ul {
+    list-style: none;
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  .nigga ul li {
+    padding: 0.625rem 0;           /* 10px 0px */
+  }
+  
+  .nigga ul img {
+    padding-right: 0.625rem;       /* 10px */
+  }
+  
+  .bum {
+    background-color: #c3f53c;
+    width: 3.75rem;                /* 60px */
+    height: 1.25rem;               /* 20px */
+    border-radius: 3.125rem;       /* 50px */
+    background-position: center;
+    border: #002c15;
+    font-family: "Inter", sans-serif;
+    font-size: x-small;
+    color: #002c15;
+    padding-bottom: 0.125rem;      /* 2px */
+  }
+  
+  .nigga h5 {
+    padding-bottom: 1.875rem;      /* 30px */
+  }
+  

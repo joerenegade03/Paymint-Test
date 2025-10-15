@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+* {
+    font-family: sans-serif;
+    background-color: #002C15;
+}
+

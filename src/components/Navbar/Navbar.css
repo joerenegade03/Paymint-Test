@@ -1,0 +1,93 @@
+nav {
+  background-color: #002c15;
+  padding-right: 6.25rem; /* 100px / 16 */
+  padding-left: 6.25rem; /* 100px / 16 */
+  padding-top: 0.0625rem; /* 1px / 16 */
+  padding-bottom: 0.0625rem; /* 1px / 16 */
+  padding: 2.125rem; /* 34px / 16 */
+}
+
+nav ol {
+  display: flex;
+  justify-content: space-between;
+  list-style: none;
+  list-style-type: none;
+  padding-left: 0rem;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0%;
+}
+
+.down {
+  cursor: pointer;
+  list-style: none;
+  display: inline-block;
+  border-radius: 3.125rem; /* 50px / 16 */
+}
+
+.down img {
+  width: 0.625rem; /* 10px / 16 */
+  height: auto;
+}
+
+.down a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  padding: 0.625rem 0.9375rem; /* 10px 15px */
+}
+
+.down .content {
+  display: none;
+  position: absolute;
+  background-color: #c3f53c;
+  color: black;
+  min-width: 3.125rem; /* 50px / 16 */
+  box-shadow: 0.125rem 0.125rem 0.3125rem hsla(0, 0%, 0%, 1);
+  border-radius: 1.25rem; /* 20px / 16 */
+}
+
+.down:hover .content {
+  display: block;
+}
+
+.content {
+  padding: 0.625rem; /* 10px / 16 */
+  box-shadow: 0.125rem 0.125rem 0.3125rem hsla(0, 0%, 0%, 1);
+}
+
+.huh {
+  border-radius: 0.3125rem; /* 5px / 16 */
+}
+
+.huh:hover {
+  background-color: #002c15;
+  color: white;
+}
+
+.jog {
+  padding-right: 40%; /* stays as % */
+}
+
+.danger {
+  color: white;
+  display: flex;
+  padding-right: 0%;
+  padding-left: 0.8125rem; /* 13px / 16 */
+  padding-top: 0.625rem; /* 10px / 16 */
+}
+
+.danger li {
+  padding-left: 1.25rem; /* 20px / 16 */
+}
+
+.typical {
+  background-color: #c3f53c;
+  width: 7.1875rem; /* 115px / 16 */
+  height: 2.5rem; /* 40px / 16 */
+  border-radius: 3.125rem; /* 50px / 16 */
+  background-position: center;
+  color: black;
+  border: #002c15;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+}

@@ -1,0 +1,54 @@
+header {
+  margin: 0rem; /* -8px / 16 */
+  padding-top: 4.375rem; /* 70px / 16 */
+  padding-bottom: 6.25rem; /* 100px / 16 */
+  padding-right: 6.25rem; /* 100px / 16 */
+  padding-left: 6.25rem; /* 100px / 16 */
+  background-color: #002c15;
+}
+
+.gaz {
+  display: flex;
+  color: white;
+  justify-content: center;
+  margin: 0rem; /* -8px / 16 */
+  margin-top: 0rem; /* -8px / 16 */
+  max-width: 100%;
+  width: 100%;
+  height: auto;
+}
+
+.man {
+  margin-right: 11%; /* stays percentage */
+  margin-top: 5%; /* stays percentage */
+}
+
+.bang {
+  font-family: "Inter", sans-serif;
+  background-color: #c3f53c;
+  width: 10rem; /* 160px / 16 */
+  height: 3.125rem; /* 50px / 16 */
+  border-radius: 3.125rem; /* 50px / 16 */
+  background-position: center;
+  color: black;
+  border: #002c15;
+  display: flex;
+  padding: 0.8125rem 0.625rem; /* 13px 10px */
+  margin: 1.875rem 0rem; /* 30px 0px */
+  font-weight: 600;
+}
+
+.bang img {
+  padding-left: 0.1875rem; /* 3px / 16 */
+}
+
+.babe {
+  padding-right: 2%; /* stays percentage */
+}
+
+.boy {
+  font-weight: 600;
+  font-size: 4.375rem; /* 70px / 16 */
+  margin: 0;
+  padding: 1.25rem 0; /* 20px 0px */
+}
